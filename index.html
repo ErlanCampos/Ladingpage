@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-      <!-- Favicon carregado direto no código (Burla o cache na hora) -->
+ <!-- Favicon carregado direto no código (Burla o cache na hora) -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' width='512' height='512'%3E%3Cdefs%3E%3ClinearGradient id='bgGrad' x1='0%25' y1='0%25' 
        x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%230d2d5e;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%231a3a6e;stop-opacity:1' /%3E%3C/linearGradient%3E%3Cfilter id='glow' x='-20%25' 
        y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='5' result='coloredBlur'/%3E%3CfeMerge%3E%3CfeMergeNode in='coloredBlur'/%3E%3CfeMergeNode in='SourceGraphic'/%3E%3C/feMerge%3E%3C/filter%3E%3C/defs%3E%3Ccircle 
@@ -34,7 +34,6 @@
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
         body {
-            /* Fundo aplicado na tela toda */
             background-color: var(--navy-dark);
             background-image:
                 linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
@@ -48,7 +47,6 @@
             position: relative;
         }
 
-        /* Círculo decorativo de fundo fixo na tela */
         body::before {
             content: '';
             position: fixed;
@@ -62,7 +60,6 @@
             z-index: 0;
         }
 
-        /* Container principal responsivo */
         .container {
             width: 100%;
             max-width: 800px;
@@ -73,7 +70,6 @@
             z-index: 1;
         }
 
-        /* Cabeçalho */
         header {
             text-align: center;
             margin-bottom: 50px;
@@ -109,7 +105,6 @@
             text-transform: uppercase;
         }
 
-        /* Títulos de seção */
         .section-title {
             font-family: 'Barlow Condensed', sans-serif;
             font-size: 22px;
@@ -129,7 +124,6 @@
             opacity: 0.7;
         }
 
-        /* Cartões */
         .card {
             background: var(--card-bg);
             border: 1px solid var(--border);
@@ -230,7 +224,6 @@
             top: -1px;
         }
 
-        /* Ajustes para telas menores (Celulares) */
         @media (max-width: 600px) {
             .container {
                 padding: 40px 20px;
@@ -281,6 +274,7 @@
 
         <div class="section-title">Criação Web</div>
 
+        <!-- Landing Page -->
         <div class="card">
             <div class="card-header">
                 <div class="icon-box"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
@@ -295,6 +289,7 @@
             </ul>
         </div>
 
+        <!-- SEO -->
         <div class="card">
             <div class="card-header">
                 <div class="icon-box"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
@@ -308,6 +303,30 @@
             </ul>
         </div>
 
+        <!-- IA & Automação -->
+        <div class="card">
+            <div class="card-header">
+                <div class="icon-box">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 2a4 4 0 0 1 4 4c0 1.1-.44 2.1-1.17 2.83A4 4 0 0 1 12 10a4 4 0 0 1-2.83-1.17A4 4 0 0 1 8 6a4 4 0 0 1 4-4z"/>
+                        <path d="M12 10v4M8 14H4a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h4M16 14h4a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-4"/>
+                        <circle cx="8" cy="19" r="1" fill="var(--orange)"/>
+                        <circle cx="16" cy="19" r="1" fill="var(--orange)"/>
+                        <path d="M12 14v6"/>
+                    </svg>
+                </div>
+                <h3>IA &amp; Automação</h3>
+            </div>
+            <p>Soluções inteligentes com inteligência artificial para automatizar tarefas e economizar tempo.</p>
+            <ul>
+                <li>Criação de chatbots inteligentes para atendimento 24h</li>
+                <li>Automação de respostas no WhatsApp e Instagram</li>
+                <li>Geração automática de conteúdos e relatórios com IA</li>
+                <li>Integração com ChatGPT e outras ferramentas de IA</li>
+            </ul>
+        </div>
+
+        <!-- Analytics -->
         <div class="card">
             <div class="card-header">
                 <div class="icon-box"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
@@ -320,6 +339,7 @@
             </ul>
         </div>
 
+        <!-- SaaS -->
         <div class="card">
             <div class="card-header">
                 <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
@@ -334,6 +354,7 @@
 
         <div class="section-title">Suporte Técnico</div>
 
+        <!-- Formatação -->
         <div class="card">
             <div class="card-header">
                 <div class="icon-box"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="12" rx="2"/><path d="M2 20h20M12 16v4"/></svg></div>
@@ -346,6 +367,7 @@
             </ul>
         </div>
 
+        <!-- Limpeza -->
         <div class="card">
             <div class="card-header">
                 <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg></div>
@@ -358,6 +380,7 @@
             </ul>
         </div>
 
+        <!-- Remoção de Vírus -->
         <div class="card">
             <div class="card-header">
                 <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
@@ -370,6 +393,7 @@
             </ul>
         </div>
 
+        <!-- Suporte & Upgrade -->
         <div class="card">
             <div class="card-header">
                 <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
